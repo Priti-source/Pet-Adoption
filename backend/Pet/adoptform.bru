@@ -1,0 +1,35 @@
+meta {
+  name: adoptform
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:4000/form/save
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "test@example.com",
+    "livingSituation": "Apartment",
+    "phoneNo": "1234567890",
+    "previousExperience": "Yes",
+    "familyComposition": "2 adults, 1 child",
+    "petId": "64fe6c2b7a1c8a0d12345678"
+  }
+}
+
+body:multipart-form {
+  email: pritrajbhar695@gmail.com
+  phone: 35578
+  livingSituation: faojrioj
+  previousExperience: good
+  familyComposition: hey
+  petId: hdso
+}
+
+settings {
+  encodeUrl: true
+}
